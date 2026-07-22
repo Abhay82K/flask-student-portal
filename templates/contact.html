@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}
+Contact
+{% endblock %}
+
+{% block content %}
+
+<form method="POST">
+
+    <label>Name</label>
+
+    <input type="text"
+           class="form-control"
+           name="username"
+           required>
+
+    <br>
+
+    <label>Email</label>
+
+    <input type="email"
+           class="form-control"
+           name="email"
+           required>
+
+    <br>
+
+    <label>Message</label>
+
+    <textarea
+        class="form-control"
+        name="message"
+        rows="4"
+        placeholder="Type your message here..."></textarea>
+
+    <br>
+
+    <button class="btn btn-success">
+        Submit
+    </button>
+
+</form>
+
+{% endblock %}
